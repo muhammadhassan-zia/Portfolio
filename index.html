@@ -218,47 +218,6 @@
             .timeline-item::after { left: 22px !important; }
             .nav-links { display: none; }
         }
-
-        /* Print Override styles for generating a perfect layout CV */
-        @media print {
-            body { background: #ffffff !important; color: #000000 !important; }
-            #bg-canvas, #custom-cursor, #cursor-blur, .navbar, header .social-links, .filter-nav, .hardware-console, #gallery, .layer-visualizer-container, .origin-tag, .project-link, .system-diagram { display: none !important; }
-            header { height: auto !important; padding: 0 0 20px 0 !important; border-bottom: 2px solid #000000; display: block !important; text-align: left !important; }
-            header h1 { font-size: 28pt !important; margin: 0 !important; color: #000000 !important; }
-            header h1 span { color: #000000 !important; text-shadow: none !important; }
-            header p { font-size: 11pt !important; color: #333333 !important; margin-bottom: 10px !important; max-width: 100% !important; }
-            header .hero-badge { display: none; }
-            .container { padding: 20px 0 !important; max-width: 100% !important; }
-            h2 { font-size: 16pt !important; color: #000000 !important; border-left: 4px solid #000000 !important; margin-bottom: 15px !important; page-break-after: avoid; }
-            .section-subtitle { display: none; }
-            .grid { display: block !important; }
-            .card { background: transparent !important; border: none !important; padding: 0 0 15px 0 !important; margin-bottom: 15px !important; border-bottom: 1px dashed #ccc !important; page-break-inside: avoid; display: block !important; }
-            .card h3 { color: #000000 !important; font-size: 13pt !important; margin-bottom: 5px !important; }
-            .card-body { color: #222222 !important; font-size: 10pt !important; margin: 0 !important; }
-            .tags { margin-top: 5px !important; margin-bottom: 0 !important; display: flex !important; }
-            .tag { background: #eeeeee !important; color: #000000 !important; border: 1px solid #aaa !important; font-size: 8pt !important; padding: 2px 6px !important; }
-            .skills-section { background: transparent !important; border: none !important; }
-            .skills-wrapper { display: block !important; }
-            .skill-group { margin-bottom: 15px !important; page-break-inside: avoid; }
-            .skill-group h4 { color: #000000 !important; border-bottom: 1px solid #000000 !important; margin-bottom: 8px !important; font-size: 11pt !important; }
-            .skill-node { background: transparent !important; border: none !important; padding: 0 10px 0 0 !important; display: inline-block !important; color: #000000 !important; font-size: 10pt !important; }
-            .skill-node::after { content: ", "; }
-            .skill-node:last-child::after { content: ""; }
-            .timeline::after { display: none; }
-            .timeline-item { width: 100% !important; left: 0 !important; padding: 0 0 15px 0 !important; }
-            .timeline-item::after { display: none; }
-            .timeline-content { background: transparent !important; border: none !important; padding: 0 !important; }
-            .timeline-content h3 { font-size: 12pt !important; color: #000000 !important; }
-            .timeline-content .institution { color: #333333 !important; font-size: 11pt !important; }
-            .timeline-content .meta { color: #555555 !important; font-size: 9pt !important; margin-bottom: 5px !important; }
-            .timeline-content p { color: #222222 !important; font-size: 10pt !important; }
-            .cert-list { display: block !important; }
-            .cert-card { background: transparent !important; border: none !important; padding: 4px 0 !important; display: block !important; }
-            .cert-card i { display: none; }
-            .cert-card h4 { color: #000000 !important; font-size: 10pt !important; display: inline-block; }
-            .cert-card p { color: #444444 !important; font-size: 9pt !important; display: inline-block; margin-left: 10px; }
-            .cert-card p::before { content: "- "; }
-        }
     </style>
 </head>
 <body>
@@ -287,7 +246,8 @@
             <a href="https://linkedin.com/in/muhammad-hassan-zia-702447366" target="_blank" class="hover-target"><i class="fab fa-linkedin"></i></a>
             <a href="https://github.com/muhammadhassan-zia" target="_blank" class="hover-target"><i class="fab fa-github"></i></a>
             <a href="tel:03113274565" class="hover-target"><i class="fas fa-phone"></i></a>
-            <a href="javascript:window.print()" title="Generate ATS Resume PDF" class="hover-target" style="color: #ffc107;"><i class="fas fa-file-pdf"></i></a>
+            <!-- Point this href directly to your real PDF document filename -->
+            <a href="your-cv-filename.pdf" download="Muhammad_Hassan_Zia_CV.pdf" title="Download CV" class="hover-target" style="color: #ffc107;"><i class="fas fa-file-invoice"></i></a>
         </div>
     </header>
 
