@@ -355,6 +355,38 @@
             </div>
 
             <div class="grid" id="project-grid">
+
+                <!-- POTETO ARCADE INTEGRATION NODE -->
+                <div class="card" data-category="embedded" id="poteto-arcade-project">
+                    <div class="card-content">
+                        <div class="origin-tag hover-target" style="background: rgba(0, 242, 254, 0.08); color: var(--accent-color); border-color: rgba(0, 242, 254, 0.15);"><i class="fas fa-gamepad"></i> 10-in-1 Handheld Firmware</div>
+                        <h3>Poteto Arcade: ESP32 Retro Gaming Console</h3>
+                        
+                        <div class="system-diagram">
+                            [6x Key Matrix] ➔ [ESP32 Core] ➔ (I2C Protocol) ➔ [128x64 SSD1306 OLED]
+                        </div>
+
+                        <div class="card-body">
+                            Engineered an optimized, highly resource-efficient C++ firmware application hosting 10 retro arcade titles on a standalone dual-core microcontroller.
+                            <ul>
+                                <li>Implemented a custom **fixed-point math raycasting engine** bringing pseudo-3D graphics to limited hardware architectures.</li>
+                                <li>Bypassed graphic buffer lag by optimizing low-level `Adafruit_GFX` register routines over an I2C communication bus.</li>
+                                <li>Modeled full hardware peripheral pinouts and validated switch software debouncing inside a bit-accurate Wokwi sandbox simulator.</li>
+                            </ul>
+                        </div>
+                        <div class="tags">
+                            <span class="tag">ESP32 (Dual-Core)</span>
+                            <span class="tag">C++ (Arduino)</span>
+                            <span class="tag">I2C Communication Bus</span>
+                            <span class="tag">Raycasting (Pseudo-3D)</span>
+                            <span class="tag">Wokwi Sandbox</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 15px; margin-top: 1rem;">
+                        <a href="https://github.com/muhammadhassan-zia/poteto-arcade-esp32" target="_blank" class="project-link hover-target" style="font-size: 0.88rem;">Repository <i class="fas fa-code"></i></a>
+                        <a href="https://wokwi.com/projects/467424344697831425" target="_blank" class="project-link hover-target" style="font-size: 0.88rem; color: #ffc107;">Live Simulator <i class="fas fa-play"></i></a>
+                    </div>
+                </div>
                 
                 <div class="card" data-category="embedded" id="vibration-project">
                     <div class="card-content">
